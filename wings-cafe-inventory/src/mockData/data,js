@@ -1,0 +1,17 @@
+export const overviewStats = { totalProducts: 120, orders: 75, totalStock: 350, outOfStock: 5 };
+export const expenseData = [
+  { month: "Jan", expenses: 400 },
+  { month: "Feb", expenses: 300 },
+  { month: "Mar", expenses: 450 },
+  { month: "Apr", expenses: 500 }
+];
+export const inventoryData = [
+  { category: "Beverages", stock: 120 },
+  { category: "Snacks", stock: 230 },
+  { category: "Desserts", stock: 50 }
+];
+export const topStores = [
+  { name: "Store A", sales: 150 },
+  { name: "Store B", sales: 120 },
+  { name: "Store C", sales: 90 }
+];

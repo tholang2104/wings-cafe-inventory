@@ -1,0 +1,210 @@
+/* ================= Sidebar ================= */
+.sidebar {
+  width: 220px;
+  background-color: #1f2937;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.sidebar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 10px;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+.sidebar-link:hover {
+  background-color: #374151;
+}
+
+.sidebar-link.active {
+  background-color: #2563eb;
+}
+
+.sidebar-link .icon {
+  margin-right: 10px;
+}
+
+/* ================= App Layout ================= */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f3f4f6;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+/* ================= Tables ================= */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;  /* horizontal scroll for small screens */
+  margin-top: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  background: #fff;
+}
+
+.products-table,
+.orders-table,
+.inventory-table,
+.sales-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 16px;
+  min-width: 600px; /* prevent squishing on small screens */
+}
+
+.products-table th,
+.orders-table th,
+.inventory-table th,
+.sales-table th {
+  background-color: #1f2937;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 18px;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.products-table td,
+.orders-table td,
+.inventory-table td,
+.sales-table td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px 18px;
+  color: #374151;
+}
+
+.products-table tr:nth-child(even),
+.orders-table tr:nth-child(even),
+.inventory-table tr:nth-child(even),
+.sales-table tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.products-table tr:hover,
+.orders-table tr:hover,
+.inventory-table tr:hover,
+.sales-table tr:hover {
+  background-color: #f1f5f9;
+  transition: background 0.2s ease-in-out;
+}
+
+/* ================= Inputs ================= */
+.products-table input,
+.orders-table input,
+.inventory-table input,
+.sales-table input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* ================= Buttons ================= */
+.products-table button,
+.orders-table button,
+.inventory-table button,
+.sales-table button {
+  margin-right: 6px;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.products-table button.edit,
+.orders-table button.edit,
+.inventory-table button.edit,
+.sales-table button.edit {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.products-table button.delete,
+.orders-table button.delete,
+.inventory-table button.delete,
+.sales-table button.delete {
+  background-color: #ef4444;
+  color: white;
+}
+
+.products-table button.edit:hover,
+.orders-table button.edit:hover,
+.inventory-table button.edit:hover,
+.sales-table button.edit:hover {
+  background-color: #2563eb;
+  transform: scale(1.05);
+}
+
+.products-table button.delete:hover,
+.orders-table button.delete:hover,
+.inventory-table button.delete:hover,
+.sales-table button.delete:hover {
+  background-color: #dc2626;
+  transform: scale(1.05);
+}
+
+/* ================= Pages & Containers ================= */
+.products-container,
+.orders-page,
+.inventory-page,
+.sales-page {
+  padding: 30px;
+  background-color: #f9fafb;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.table-container {
+  width: 100%;
+  max-width: 1400px; /* center and expand */
+  margin: 0 auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* ================= Charts ================= */
+.chart-container,
+.inventory-chart-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* ================= Typography ================= */
+h2, h3, h4 {
+  color: #00796b;
+  margin: 10px 0;
+}
